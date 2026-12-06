@@ -1,0 +1,19 @@
+{
+  "name": "brepl-opencode-plugin",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "brepl integration for OpenCode: Clojure syntax validation, auto-fix and REPL evaluation",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node brepl.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.4.5",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.0"
+  }
+}
